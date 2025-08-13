@@ -1,0 +1,18 @@
+apis :-- 
+we need to use them
+we need write a code i python to fetch data of an api
+multiple conditions and getting data on those conditions
+
+aq1qew1sdndnjajakjsk123456789
+
+api :-- free :----
+api :-- paid
+
+api :-- public :--- 
+api :-- private
+
+
+free :-- public :-- 
+
+products :-- fakestoreapi, dummyjson, jsonplaceholder
+food  :-- dummyjson
